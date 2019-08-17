@@ -1,2 +1,0 @@
-- betting platform for game reviews
-  - ai plays the game too
